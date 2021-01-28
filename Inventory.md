@@ -1,5 +1,5 @@
 
-* [_dx_provision_dsource.py_](https://github.com/delphix/dxtoolkit/wiki/dx_get_db_env) 
+* [_dx_provision_dsource.py_](https://github.com/delphix/delphixpy-examples/wiki/dx_provision_dsource) 
 * [_dx_snapshot_db.py_](https://github.com/delphix/dxtoolkit/wiki/dx_ctl_dsource)
 * [_dx_refresh_vdb.py_](https://github.com/delphix/dxtoolkit/wiki/dx_refresh_db)
 * [_dx_rewind_vdb.py_](https://github.com/delphix/dxtoolkit/wiki/dx_rewind_db)
