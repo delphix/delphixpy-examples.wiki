@@ -9,4 +9,4 @@
 * [_ss_container.py_](https://github.com/delphix/dxtoolkit/wiki/dx_ctl_js_bookmarks)
 * [_ss_bookmark.py_](https://github.com/delphix/dxtoolkit/wiki/dx_get_js_snapshots)
 * [_ss_branch.py_](https://github.com/delphix/dxtoolkit/wiki/dx_get_js_containers)
-* [_dx_environment.py_](https://github.com/delphix/dxtoolkit/wiki/dx_get_analytics) 
+* [_dx_environment.py_](https://github.com/delphix/delphixpy-examples/wiki/dx_environment) 
