@@ -136,7 +136,7 @@ Every script will create a log file by the same name under the /logs/ directory.
 
 Dataset Group:
 
-* [_dx_provision_dsource.py_](https://github.com/delphix/dxtoolkit/wiki/dx_get_db_env) - To create a dSource. 
+* [_dx_provision_dsource.py_](https://github.com/delphix/delphixpy-examples/wiki/dx_provision_dsource) - To create a dSource. 
 * [_dx_snapshot_db.py_](https://github.com/delphix/dxtoolkit/wiki/dx_ctl_dsource) - To create a snapshot of a dSource or VDB
 * [_dx_refresh_vdb.py_](https://github.com/delphix/dxtoolkit/wiki/dx_refresh_db) - To refresh a VDB using snapshot or point in time
 * [_dx_rewind_vdb.py_](https://github.com/delphix/dxtoolkit/wiki/dx_rewind_db) - To rewind a VDB using snapshot or point in time
