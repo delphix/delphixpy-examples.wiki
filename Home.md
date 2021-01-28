@@ -141,7 +141,7 @@ Dataset Group:
 * [_dx_refresh_vdb.py_](https://github.com/delphix/dxtoolkit/wiki/dx_refresh_db) - To refresh a VDB using snapshot or point in time
 * [_dx_rewind_vdb.py_](https://github.com/delphix/dxtoolkit/wiki/dx_rewind_db) - To rewind a VDB using snapshot or point in time
 * [_dx_operations.py_](https://github.com/delphix/dxtoolkit/wiki/dx_get_hierarchy) - To list, start, stop, enable, disable VDBs
-* [_dx_delete_vdb.py_](https://github.com/delphix/dxtoolkit/wiki/dx_get_dbhooks) - To delete a VDB or dSource
+* [_dx_delete_vdb.py_](https://github.com/delphix/delphixpy-examples/wiki/dx_delete_vdb) - To delete a VDB or dSource
 
 
 Self-Service Group:
