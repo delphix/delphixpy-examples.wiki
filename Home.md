@@ -153,7 +153,7 @@ Self-Service Group:
 
 Admin Group:
 
-* [_dx_environment.py_](https://github.com/delphix/dxtoolkit/wiki/dx_get_analytics) - To list, create, refresh, delete, update environments
+* [_dx_environment.py_](https://github.com/delphix/delphixpy-examples/wiki/dx_environment) - To list, create, refresh, delete, update environments
 
 
 ### Usage Examples
