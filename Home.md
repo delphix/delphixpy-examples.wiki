@@ -1,6 +1,6 @@
 
 ## Overview
-This project includes a set of python scripts that leverage delphixpy module to interact with Delphix engines.  No knowledge of python or programming experience is required unless you want to extend or modify these scripts. 
+This project includes a set of python scripts that leverage delphixpy module to interact with Delphix engines.  To use these scripts, no knowledge of python or programming experience is required unless you wish to extend or modify these scripts. 
 
 ## Wait... What's Delphix?
 In the most simplest answer, [Delphix](http://www.delphix.com) is an
