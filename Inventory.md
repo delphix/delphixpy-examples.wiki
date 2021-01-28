@@ -4,7 +4,7 @@
 * [_dx_refresh_vdb.py_](https://github.com/delphix/dxtoolkit/wiki/dx_refresh_db)
 * [_dx_rewind_vdb.py_](https://github.com/delphix/dxtoolkit/wiki/dx_rewind_db)
 * [_dx_operations.py_](https://github.com/delphix/dxtoolkit/wiki/dx_get_hierarchy)
-* [_dx_delete_vdb.py_](https://github.com/delphix/dxtoolkit/wiki/dx_get_dbhooks) 
+* [_dx_delete_vdb.py_](https://github.com/delphix/delphixpy-examples/wiki/dx_delete_vdb) 
 * [_ss_template.py_](https://github.com/delphix/dxtoolkit/wiki/dx_get_js_bookmarks)
 * [_ss_container.py_](https://github.com/delphix/dxtoolkit/wiki/dx_ctl_js_bookmarks)
 * [_ss_bookmark.py_](https://github.com/delphix/dxtoolkit/wiki/dx_get_js_snapshots)
