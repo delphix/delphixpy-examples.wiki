@@ -158,6 +158,6 @@ Admin Group:
 
 ### Usage Examples
 
-A full list of scripts can be found in [Scripts Inventory](https://github.com/delphix/dxtoolkit/wiki/dxtoolkit_list)
+A full list of scripts can be found in [Inventory](https://github.com/delphix/dxtoolkit/wiki/dxtoolkit_list)
 
-To view additional details and usage examples for a script, click on the script name above or from the [Scripts Inventory](https://github.com/delphix/dxtoolkit/wiki/dxtoolkit_list) page
+To view additional details and usage examples for a script, click on the script name above or from the [Inventory](https://github.com/delphix/dxtoolkit/wiki/dxtoolkit_list) page
